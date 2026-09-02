@@ -2,10 +2,8 @@ import React, { useState } from 'react'
 import { Mail, Phone, Send, CheckCircle2, MapPin, Globe } from 'lucide-react'
 import { SITE } from '../site'
 
-const FORMSPREE_ID = import.meta.env.VITE_FORMSPREE_ID?.trim()
-
 export default function Contact() {
-  const [form, setForm] = useState({ name: '', email: '', company: '', message: '' })
+  const [form, setForm] = useState({ name: '', email: '', company: '', message: '', website: '' })
   const [submitted, setSubmitted] = useState(false)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
@@ -17,37 +15,40 @@ export default function Contact() {
     setLoading(true)
     setError('')
 
-    if (FORMSPREE_ID) {
-      try {
-        const res = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({
-            name: form.name,
-            email: form.email,
-            company: form.company,
-            message: form.message,
-            _subject: `[EPS Website] ${form.company || form.name}`,
-            _replyto: form.email,
-          }),
-        })
-        if (!res.ok) throw new Error('Could not send message')
-        setSubmitted(true)
-      } catch {
-        setError(`Could not send your message. Please email us at ${SITE.emails.contact}.`)
-      } finally {
-        setLoading(false)
+    try {
+      const res = await fetch(`${SITE.api.base}/public/contact`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          name: form.name,
+          email: form.email,
+          company: form.company,
+          message: form.message,
+          source: 'eps-website',
+          website: form.website,
+        }),
+      })
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok) {
+        const detail = data.detail
+        const message =
+          typeof detail === 'string'
+            ? detail
+            : Array.isArray(detail)
+              ? detail.map((item) => item.msg || item).join(' ')
+              : 'Could not send your message.'
+        throw new Error(message)
       }
-      return
+      setSubmitted(true)
+    } catch (err) {
+      setError(
+        err instanceof Error && err.message
+          ? err.message
+          : `Could not send your message. Please email us at ${SITE.emails.contact}.`,
+      )
+    } finally {
+      setLoading(false)
     }
-
-    const subject = encodeURIComponent(`Partnership inquiry — ${form.company || form.name}`)
-    const body = encodeURIComponent(
-      `Name: ${form.name}\nEmail: ${form.email}\nCompany: ${form.company || '—'}\n\n${form.message}`,
-    )
-    window.location.href = `mailto:${SITE.emails.contact}?subject=${subject}&body=${body}`
-    setLoading(false)
-    setSubmitted(true)
   }
 
   return (
@@ -135,9 +136,7 @@ export default function Contact() {
                 <h3 className="font-display font-bold text-3xl text-gray-900 mb-4 tracking-tight">Thank you</h3>
                 <div className="w-8 h-[2px] bg-gray-900 mb-4" />
                 <p className="text-gray-600 text-base max-w-sm">
-                  {FORMSPREE_ID
-                    ? 'Your message was sent. Our team will be in touch shortly.'
-                    : 'Your email client should have opened — send the message and we will respond soon.'}
+                  Your message was sent to our team. We will be in touch shortly.
                 </p>
               </div>
             ) : (
@@ -145,6 +144,16 @@ export default function Contact() {
                 {error && (
                   <p className="text-red-600 text-sm bg-red-50 border border-red-100 px-4 py-3">{error}</p>
                 )}
+                <input
+                  type="text"
+                  name="website"
+                  value={form.website}
+                  onChange={handleChange}
+                  tabIndex={-1}
+                  autoComplete="off"
+                  className="hidden"
+                  aria-hidden="true"
+                />
                 <div className="grid sm:grid-cols-2 gap-8">
                   <div>
                     <label className="block font-bold text-[10px] uppercase tracking-widest text-gray-500 mb-2">Full Name *</label>
@@ -212,7 +221,7 @@ export default function Contact() {
                   )}
                 </button>
                 <p className="text-gray-400 text-[10px] uppercase tracking-wider text-center mt-6">
-                  Messages are sent to {SITE.emails.contact}. Your information is handled in accordance with our privacy policy.
+                  Messages are delivered to {SITE.emails.contact}. Your information is handled in accordance with our privacy policy.
                 </p>
               </form>
             )}

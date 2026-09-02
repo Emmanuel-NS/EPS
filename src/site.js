@@ -10,6 +10,10 @@ export const SITE = {
     contact: 'info@farumasi.com',
   },
 
+  api: {
+    base: import.meta.env.VITE_API_BASE_URL?.trim() || 'https://api.farumasi.com/api/v1',
+  },
+
   phones: {
     display: '+250790160172',
     tel: 'tel:+250790160172',
