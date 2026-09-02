@@ -19,13 +19,13 @@ const pillars = [
   {
     icon: <Smartphone size={24} />,
     tag: 'Digital Pillar',
-    title: 'FARUMASI Architecture',
-    desc: 'Our flagship digital platform connecting patients, pharmacies, and logistic providers via real-time pharmaceutical architecture.',
+    title: 'FARUMASI Platform',
+    desc: 'Our flagship digital health platform — connecting patients to medicines, pharmacists, and the right pharmacy at the right time.',
     features: [
-      'Patient medicine search networks',
-      'Prescription & verification gateways',
-      'Pharmacy supply dashboard',
-      'Logistics and tracking management'
+      'OTC & prescription medicine discovery',
+      'Pharmacist consultation & digital labeling',
+      'AI-powered pharmacy matching',
+      'Health education & accessible design',
     ],
     cta: { label: 'Explore Platform', href: '#farumasi' },
     image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=2000'
