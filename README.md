@@ -1,6 +1,6 @@
 # E-Pharma Services Rwanda — Website
 
-Investor and company website for **E-Pharma Services Rwanda** and the live **FARUMASI** digital health platform ([www.farumasi.com](https://www.farumasi.com)).
+Corporate website for **E-Pharma Services Rwanda** and the **FARUMASI** digital health platform.
 
 Live preview: [eps-blue.vercel.app](https://eps-blue.vercel.app)
 
@@ -19,7 +19,7 @@ eps-website/
 │   └── _redirects             ← Netlify SPA fallback
 │
 ├── src/
-│   ├── site.js                ← Shared URLs, emails, WhatsApp
+│   ├── site.js                ← Shared URLs and contact email
 │   ├── components/
 │   │   ├── Navbar.jsx
 │   │   ├── Hero.jsx
@@ -30,10 +30,8 @@ eps-website/
 │   │   ├── Farumasi.jsx
 │   │   ├── PlatformFeatures.jsx
 │   │   ├── Traction.jsx
-│   │   ├── Investors.jsx
-│   │   ├── WhyRwanda.jsx
-│   │   ├── Impact.jsx
-│   │   ├── Founder.jsx
+│   │   ├── Partners.jsx
+│   │   ├── Leadership.jsx
 │   │   ├── Contact.jsx
 │   │   └── Footer.jsx
 │   ├── App.jsx
@@ -63,9 +61,9 @@ Hero uses a YouTube embed of the FARUMASI platform overview (no local video requ
 
 ## Contact form
 
-Copy `.env.example` to `.env` and set `VITE_FORMSPREE_ID` for Formspree. Without it, the form opens a `mailto:` to the founder email.
+Copy `.env.example` to `.env` and set `VITE_FORMSPREE_ID` for Formspree. Without it, the form opens a `mailto:` to the general contact email.
 
-Support: **support@farumasi.com** · WhatsApp: **+250780946600**
+Contact: **support@farumasi.com**
 
 ---
 

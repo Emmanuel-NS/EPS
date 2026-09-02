@@ -1,5 +1,5 @@
 import React from 'react'
-import { Play, ArrowRight, ChevronDown, ExternalLink } from 'lucide-react'
+import { ArrowRight, ChevronDown } from 'lucide-react'
 import { SITE } from '../site'
 
 export default function Hero() {
@@ -21,41 +21,27 @@ export default function Hero() {
           <div className="max-w-5xl mx-auto flex flex-col items-center">
             <div className="inline-flex items-center gap-3 bg-green-700 text-white text-xs font-bold tracking-widest uppercase px-5 py-2.5 rounded-full mb-10 animate-fade-in">
               <span className="w-2 h-2 rounded-full bg-white" />
-              Rwanda-Based Health-Tech
+              Pharmaceutical &amp; Digital Health
             </div>
 
             <h1 className="font-display text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] font-bold leading-[1.05] tracking-tight mb-8 animate-fade-up text-white">
-              Redefining Healthcare <br className="hidden md:block" />
-              <span className="text-green-400">Infrastructure</span> in Rwanda
+              Smarter Healthcare Access <br className="hidden md:block" />
+              <span className="text-green-400">for Rwanda</span>
             </h1>
 
             <p className="text-lg md:text-2xl text-gray-200 leading-relaxed font-normal mb-12 max-w-3xl mx-auto animate-fade-up" style={{ animationDelay: '0.15s' }}>
-              {SITE.company} bridges pharmaceutical market entry with {SITE.product} — our live digital platform connecting patients, verified pharmacies, delivery riders, and international suppliers.
+              {SITE.company} combines strategic market-entry services with {SITE.product} — an integrated platform connecting patients, pharmacies, and healthcare partners.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center gap-5 justify-center animate-fade-up w-full sm:w-auto" style={{ animationDelay: '0.3s' }}>
-              <a
-                href={SITE.farumasi.patient}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-white text-gray-900 font-bold px-9 py-4 rounded-full hover:bg-gray-100 transition-colors duration-200 text-base"
-              >
-                <Play size={20} className="text-green-700" fill="currentColor" />
-                Try {SITE.product} Live
-                <ExternalLink size={16} className="opacity-60" />
-              </a>
-              <a href="#investors" className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-transparent border-2 border-white/40 text-white font-bold px-9 py-4 rounded-full hover:border-white hover:bg-white/10 transition-colors duration-200 text-base">
-                For Investors
+              <a href="#farumasi" className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-white text-gray-900 font-bold px-9 py-4 rounded-full hover:bg-gray-100 transition-colors duration-200 text-base">
+                Explore {SITE.product}
                 <ArrowRight size={18} />
               </a>
-            </div>
-
-            <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-white/60 text-sm animate-fade-in" style={{ animationDelay: '0.5s' }}>
-              <a href={SITE.farumasi.patient} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors font-mono text-green-300">
-                www.farumasi.com
+              <a href="#contact" className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-transparent border-2 border-white/40 text-white font-bold px-9 py-4 rounded-full hover:border-white hover:bg-white/10 transition-colors duration-200 text-base">
+                Contact Us
+                <ArrowRight size={18} />
               </a>
-              <span aria-hidden>·</span>
-              <span>Patient · Pharmacy · Rider · Admin portals live</span>
             </div>
           </div>
         </div>

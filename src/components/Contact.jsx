@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { Mail, Send, CheckCircle2, MapPin, Globe, Phone } from 'lucide-react'
+import { Mail, Send, CheckCircle2, MapPin, Globe } from 'lucide-react'
 import { SITE } from '../site'
 
 const FORMSPREE_ID = import.meta.env.VITE_FORMSPREE_ID?.trim()
@@ -40,11 +40,11 @@ export default function Contact() {
       return
     }
 
-    const subject = encodeURIComponent(`[EPS] Partnership inquiry — ${form.company || form.name}`)
+    const subject = encodeURIComponent(`Partnership inquiry — ${form.company || form.name}`)
     const body = encodeURIComponent(
       `Name: ${form.name}\nEmail: ${form.email}\nCompany: ${form.company || '—'}\n\n${form.message}`,
     )
-    window.location.href = `mailto:${SITE.emails.founder}?subject=${subject}&body=${body}`
+    window.location.href = `mailto:${SITE.emails.contact}?subject=${subject}&body=${body}`
     setLoading(false)
     setSubmitted(true)
   }
@@ -54,14 +54,14 @@ export default function Contact() {
       <div className="container-xl">
         <div className="text-center mb-20 max-w-3xl mx-auto">
           <div className="inline-flex items-center text-gray-500 font-bold text-[10px] tracking-[0.2em] uppercase mb-6">
-            Get In Touch
+            Contact
           </div>
           <h2 className="font-display text-4xl lg:text-5xl font-bold text-white leading-[1.1] tracking-tight mb-8">
-            Partner With Us to Build Smarter Healthcare Access in Rwanda.
+            Let&apos;s start a conversation.
           </h2>
           <div className="w-12 h-px bg-white/20 mx-auto mb-8" />
           <p className="text-gray-400 text-lg leading-relaxed font-normal">
-            Investors, incubators, international pharma companies, pharmacies, and healthcare stakeholders — we welcome the conversation.
+            Whether you represent a healthcare company, pharmacy network, or institutional partner — we&apos;d welcome hearing from you.
           </p>
         </div>
 
@@ -69,47 +69,27 @@ export default function Contact() {
           <div className="lg:col-span-2 bg-gray-50 border-b lg:border-b-0 lg:border-r border-gray-200 p-10 flex flex-col justify-between">
             <div className="space-y-12">
               <div>
-                <div className="text-gray-900 font-bold text-xs uppercase tracking-[0.2em] mb-6">Direct Contact</div>
-                <div className="space-y-6">
-                  <a href={`mailto:${SITE.emails.support}`} className="flex items-start gap-4 group">
-                    <div className="w-10 h-10 bg-white border border-gray-200 flex items-center justify-center text-gray-900 shrink-0 group-hover:bg-gray-900 group-hover:text-white transition-colors duration-300">
-                      <Mail size={16} />
-                    </div>
-                    <div>
-                      <div className="text-[10px] uppercase font-bold tracking-widest text-gray-500 mb-1">Platform &amp; support</div>
-                      <div className="text-gray-900 text-sm font-semibold group-hover:text-green-600 transition-colors break-all">{SITE.emails.support}</div>
-                    </div>
-                  </a>
-                  <a href={`mailto:${SITE.emails.founder}`} className="flex items-start gap-4 group">
-                    <div className="w-10 h-10 bg-white border border-gray-200 flex items-center justify-center text-gray-900 shrink-0 group-hover:bg-gray-900 group-hover:text-white transition-colors duration-300">
-                      <Mail size={16} />
-                    </div>
-                    <div>
-                      <div className="text-[10px] uppercase font-bold tracking-widest text-gray-500 mb-1">Founder &amp; partnerships</div>
-                      <div className="text-gray-900 text-sm font-semibold group-hover:text-green-600 transition-colors break-all">{SITE.emails.founder}</div>
-                    </div>
-                  </a>
-                  <a href={SITE.phones.whatsappHref} target="_blank" rel="noopener noreferrer" className="flex items-start gap-4 group">
-                    <div className="w-10 h-10 bg-white border border-gray-200 flex items-center justify-center text-gray-900 shrink-0 group-hover:bg-gray-900 group-hover:text-white transition-colors duration-300">
-                      <Phone size={16} />
-                    </div>
-                    <div>
-                      <div className="text-[10px] uppercase font-bold tracking-widest text-gray-500 mb-1">WhatsApp</div>
-                      <div className="text-gray-900 text-sm font-semibold group-hover:text-green-600 transition-colors">{SITE.phones.whatsapp}</div>
-                    </div>
-                  </a>
-                </div>
+                <div className="text-gray-900 font-bold text-xs uppercase tracking-[0.2em] mb-6">Get in touch</div>
+                <a href={`mailto:${SITE.emails.contact}`} className="flex items-start gap-4 group">
+                  <div className="w-10 h-10 bg-white border border-gray-200 flex items-center justify-center text-gray-900 shrink-0 group-hover:bg-gray-900 group-hover:text-white transition-colors duration-300">
+                    <Mail size={16} />
+                  </div>
+                  <div>
+                    <div className="text-[10px] uppercase font-bold tracking-widest text-gray-500 mb-1">General inquiries</div>
+                    <div className="text-gray-900 text-sm font-semibold group-hover:text-green-600 transition-colors break-all">{SITE.emails.contact}</div>
+                  </div>
+                </a>
               </div>
 
               <div>
-                <div className="text-gray-900 font-bold text-xs uppercase tracking-[0.2em] mb-6">Details</div>
+                <div className="text-gray-900 font-bold text-xs uppercase tracking-[0.2em] mb-6">Company</div>
                 <div className="space-y-6">
                   <div className="flex items-start gap-4">
                     <div className="w-10 h-10 bg-white border border-gray-200 flex items-center justify-center text-gray-900 shrink-0">
                       <MapPin size={16} />
                     </div>
                     <div>
-                      <div className="text-[10px] uppercase font-bold tracking-widest text-gray-500 mb-1">Location</div>
+                      <div className="text-[10px] uppercase font-bold tracking-widest text-gray-500 mb-1">Headquarters</div>
                       <div className="text-gray-800 text-sm font-medium">{SITE.location}</div>
                     </div>
                   </div>
@@ -118,7 +98,7 @@ export default function Contact() {
                       <Globe size={16} />
                     </div>
                     <div>
-                      <div className="text-[10px] uppercase font-bold tracking-widest text-gray-500 mb-1">Focus</div>
+                      <div className="text-[10px] uppercase font-bold tracking-widest text-gray-500 mb-1">Markets</div>
                       <div className="text-gray-800 text-sm font-medium">{SITE.focus}</div>
                     </div>
                   </div>
@@ -128,15 +108,9 @@ export default function Contact() {
 
             <div className="mt-12 bg-gray-900 p-8 text-white relative">
               <div className="absolute top-0 left-0 w-1 h-full bg-green-500" />
-              <div className="font-bold uppercase text-[10px] tracking-widest mb-4 opacity-60">We welcome outreach from:</div>
-              <ul className="space-y-3 text-white text-xs font-normal">
-                {['Investors & innovation programs', 'Incubators & accelerators', 'International pharma & supplement companies', 'Pharmacies in Rwanda', 'Healthcare ecosystem stakeholders', 'Regulatory & government bodies'].map((item) => (
-                  <li key={item} className="flex items-center gap-3">
-                    <div className="w-1.5 h-1.5 bg-green-500 shrink-0" />
-                    <span className="opacity-90">{item}</span>
-                  </li>
-                ))}
-              </ul>
+              <p className="text-gray-300 text-sm leading-relaxed">
+                We typically respond to partnership and business inquiries within two business days.
+              </p>
             </div>
           </div>
 
@@ -150,8 +124,8 @@ export default function Contact() {
                 <div className="w-8 h-[2px] bg-gray-900 mb-4" />
                 <p className="text-gray-600 text-base max-w-sm">
                   {FORMSPREE_ID
-                    ? 'Your message was sent. We will respond shortly.'
-                    : 'Your email client should have opened — send the message and we will get back to you soon.'}
+                    ? 'Your message was sent. Our team will be in touch shortly.'
+                    : 'Your email client should have opened — send the message and we will respond soon.'}
                 </p>
               </div>
             ) : (
@@ -186,7 +160,7 @@ export default function Contact() {
                   </div>
                 </div>
                 <div>
-                  <label className="block font-bold text-[10px] uppercase tracking-widest text-gray-500 mb-2">Company / Organisation</label>
+                  <label className="block font-bold text-[10px] uppercase tracking-widest text-gray-500 mb-2">Organisation</label>
                   <input
                     type="text"
                     name="company"
@@ -197,14 +171,14 @@ export default function Contact() {
                   />
                 </div>
                 <div>
-                  <label className="block font-bold text-[10px] uppercase tracking-widest text-gray-500 mb-2">How Can We Work Together? *</label>
+                  <label className="block font-bold text-[10px] uppercase tracking-widest text-gray-500 mb-2">Message *</label>
                   <textarea
                     name="message"
                     required
                     rows={4}
                     value={form.message}
                     onChange={handleChange}
-                    placeholder="Investment interest, partnership, market entry, pharmacy onboarding…"
+                    placeholder="Tell us about your interest or inquiry…"
                     className="w-full bg-transparent border-b-2 border-gray-200 py-3 text-sm focus:outline-none focus:border-gray-900 transition-colors rounded-none placeholder-gray-400 resize-none"
                   />
                 </div>
@@ -220,13 +194,13 @@ export default function Contact() {
                     </>
                   ) : (
                     <>
-                      {FORMSPREE_ID ? 'Send Message' : 'Send via Email'}
+                      Send Message
                       <Send size={16} />
                     </>
                   )}
                 </button>
                 <p className="text-gray-400 text-[10px] uppercase tracking-wider text-center mt-6">
-                  We respect your privacy. Your information is only used to respond to your inquiry.
+                  Your information is handled in accordance with our privacy policy.
                 </p>
               </form>
             )}
