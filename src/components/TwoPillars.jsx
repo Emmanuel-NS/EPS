@@ -4,16 +4,16 @@ import { Globe, Smartphone, ArrowRight, CheckCircle2 } from 'lucide-react'
 const pillars = [
   {
     icon: <Globe size={24} />,
-    tag: 'Service Pillar',
-    title: 'Market Entry Support',
-    desc: 'We help international and regional healthcare product companies navigate and enter the Rwandan market with total confidence.',
+    tag: 'Consultation Pillar',
+    title: 'Healthcare Consultation',
+    desc: 'Strategic advisory for international and regional healthcare companies navigating Rwanda\'s pharmaceutical and regulatory landscape.',
     features: [
-      'Regulatory pathway coordination',
+      'Regulatory pathway guidance',
       'Go-to-market strategy & positioning',
       'Distribution pathway planning',
-      'Local eco-system onboarding'
+      'Local ecosystem onboarding',
     ],
-    cta: { label: 'Learn More', href: '#market-entry' },
+    cta: { label: 'Learn More', href: '#consultation' },
     image: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&q=80&w=2000'
   },
   {

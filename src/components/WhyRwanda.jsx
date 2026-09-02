@@ -20,7 +20,7 @@ const reasons = [
   {
     icon: <Globe2 size={24} />,
     title: 'Gateway to Sub-Saharan Africa',
-    desc: 'FARUMASI is designed to begin in Rwanda and scale. The platform architecture and market entry framework are built for regional expansion across Sub-Saharan Africa.',
+    desc: 'FARUMASI is designed to begin in Rwanda and scale. The platform architecture and consultation framework are built for regional expansion across Sub-Saharan Africa.',
   },
 ]
 
@@ -89,7 +89,7 @@ export default function WhyRwanda() {
                 "Built in Rwanda. Designed for Africa."
               </div>
               <p className="text-gray-400 text-sm leading-relaxed">
-                FARUMASI's architecture and E-Pharma's market entry framework are built for regional scalability — starting strong in Rwanda, with a clear vision for Sub-Saharan Africa expansion.
+                FARUMASI&apos;s architecture and E-Pharma&apos;s consultation services are built for regional scalability — starting strong in Rwanda, with a clear vision for Sub-Saharan Africa expansion.
               </p>
             </div>
           </div>

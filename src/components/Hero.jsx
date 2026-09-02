@@ -30,7 +30,7 @@ export default function Hero() {
             </h1>
 
             <p className="text-lg md:text-2xl text-gray-200 leading-relaxed font-normal mb-12 max-w-3xl mx-auto animate-fade-up" style={{ animationDelay: '0.15s' }}>
-              {SITE.company} combines strategic market-entry services with {SITE.product} — an integrated platform connecting patients, pharmacies, and healthcare partners.
+              {SITE.company} combines expert healthcare consultation with {SITE.product} — an integrated platform connecting patients, pharmacies, and healthcare partners.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center gap-5 justify-center animate-fade-up w-full sm:w-auto" style={{ animationDelay: '0.3s' }}>

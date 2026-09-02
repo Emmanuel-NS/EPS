@@ -26,7 +26,7 @@ eps-website/
 │   │   ├── CredibilityStrip.jsx
 │   │   ├── About.jsx
 │   │   ├── TwoPillars.jsx
-│   │   ├── MarketEntry.jsx
+│   │   ├── Consultation.jsx
 │   │   ├── Farumasi.jsx
 │   │   ├── PlatformFeatures.jsx
 │   │   ├── Traction.jsx
@@ -254,7 +254,7 @@ const handleSubmit = async (e) => {
 - The website is fully static — no backend required
 - All data is hardcoded in components for easy editing
 - To update traction, edit `src/components/Traction.jsx`
-- To update services, edit `src/components/MarketEntry.jsx`
+- To update consultation services, edit `src/components/Consultation.jsx`
 - To update platform features, edit `src/components/PlatformFeatures.jsx`
 
 ---

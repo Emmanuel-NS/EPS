@@ -11,7 +11,7 @@ const highlights = [
   {
     icon: <Layers size={22} />,
     title: 'Dual capability',
-    desc: 'Market-entry advisory and a proprietary digital platform give partners a single point of contact for entering and operating in Rwanda.',
+    desc: 'Healthcare consultation and a proprietary digital platform give partners a single point of contact for operating in Rwanda.',
   },
   {
     icon: <Shield size={22} />,

@@ -5,7 +5,7 @@ import { SITE } from '../site'
 const navLinks = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
-  { label: 'Market Entry', href: '#market-entry' },
+  { label: 'Consultation', href: '#consultation' },
   { label: 'FARUMASI', href: '#farumasi' },
   { label: 'Platform', href: '#features' },
   { label: 'Partners', href: '#partners' },

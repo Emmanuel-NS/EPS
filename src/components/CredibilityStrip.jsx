@@ -10,7 +10,7 @@ const creds = [
   {
     icon: <Building2 size={20} />,
     label: 'Integrated Services',
-    desc: 'Market entry advisory and digital health infrastructure under one roof',
+    desc: 'Healthcare consultation and digital health infrastructure under one roof',
   },
   {
     icon: <Globe size={20} />,

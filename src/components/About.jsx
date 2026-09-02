@@ -58,9 +58,9 @@ export default function About() {
                 </p>
               </div>
               <div className="border-l border-gray-200 pl-5">
-                <div className="text-gray-900 font-bold text-[10px] uppercase tracking-widest mb-2">Market Entry</div>
+                <div className="text-gray-900 font-bold text-[10px] uppercase tracking-widest mb-2">Consultation</div>
                 <p className="text-gray-600 text-sm leading-relaxed">
-                  We guide international health companies to enter and integrate within the Rwandan ecosystem responsibly.
+                  We provide strategic pharmaceutical and healthcare consultation for companies entering and operating in Rwanda.
                 </p>
               </div>
             </div>

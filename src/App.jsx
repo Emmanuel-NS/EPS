@@ -4,7 +4,7 @@ import Hero from './components/Hero'
 import CredibilityStrip from './components/CredibilityStrip'
 import About from './components/About'
 import TwoPillars from './components/TwoPillars'
-import MarketEntry from './components/MarketEntry'
+import Consultation from './components/Consultation'
 import Farumasi from './components/Farumasi'
 import PlatformFeatures from './components/PlatformFeatures'
 import Traction from './components/Traction'
@@ -42,7 +42,7 @@ export default function App() {
         <CredibilityStrip />
         <About />
         <TwoPillars />
-        <MarketEntry />
+        <Consultation />
         <Farumasi />
         <PlatformFeatures />
         <Traction />

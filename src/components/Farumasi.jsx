@@ -21,7 +21,7 @@ const userGroups = [
   {
     icon: <Package size={22} />,
     title: 'Suppliers',
-    desc: 'International manufacturers and brands entering Rwanda through structured market-entry pathways.',
+    desc: 'International manufacturers and brands supported through structured consultation and distribution pathways.',
   },
   {
     icon: <Layers size={22} />,

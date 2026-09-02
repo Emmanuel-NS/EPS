@@ -3,7 +3,7 @@ import { Menu, X } from 'lucide-react'
 
 const navLinks = [
   { label: 'About', href: '#about' },
-  { label: 'Market Entry', href: '#market-entry' },
+  { label: 'Consultation', href: '#consultation' },
   { label: 'FARUMASI', href: '#farumasi' },
   { label: 'Partners', href: '#partners' },
   { label: 'Contact', href: '#contact' },
