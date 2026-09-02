@@ -64,7 +64,7 @@ export default function MarketEntry() {
             </p>
             <div className="bg-white border-l-4 border-gray-900 p-6 shadow-sm">
               <p className="text-gray-900 text-sm leading-relaxed font-semibold">
-                "We do not replace official regulatory authorities â€” we provide the necessary local insight, preparation, and operational coordination to ensure your market entry is responsible and completely compliant."
+                "We do not replace official regulatory authorities — we provide the necessary local insight, preparation, and operational coordination to ensure your market entry is responsible and completely compliant."
               </p>
             </div>
           </div>

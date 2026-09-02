@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react'
+import { SITE } from './site'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import CredibilityStrip from './components/CredibilityStrip'
@@ -11,6 +12,7 @@ import Traction from './components/Traction'
 import WhyRwanda from './components/WhyRwanda'
 import Impact from './components/Impact'
 import Founder from './components/Founder'
+import Investors from './components/Investors'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 
@@ -46,6 +48,7 @@ export default function App() {
         <Farumasi />
         <PlatformFeatures />
         <Traction />
+        <Investors />
         <WhyRwanda />
         <Impact />
         <Founder />
@@ -56,7 +59,7 @@ export default function App() {
       {/* Sticky Social Icons */}
       <div className="fixed bottom-6 right-6 z-50 flex flex-col gap-3">
         <a 
-          href="https://www.linkedin.com/in/emmanuel-nsabagasani" 
+          href={SITE.social.linkedIn} 
           target="_blank" 
           rel="noopener noreferrer"
           className="w-12 h-12 bg-[#0077b5] text-white flex items-center justify-center shadow-lg hover:scale-110 transition-transform duration-300"
@@ -67,7 +70,7 @@ export default function App() {
           </svg>
         </a>
         <a 
-          href="https://wa.me/250790160172" 
+          href={SITE.phones.whatsappHref} 
           target="_blank" 
           rel="noopener noreferrer"
           className="w-12 h-12 bg-[#25D366] text-white flex items-center justify-center shadow-lg hover:scale-110 transition-transform duration-300"

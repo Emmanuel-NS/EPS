@@ -1,21 +1,25 @@
 # E-Pharma Services Rwanda — Website
 
-A production-ready React + Tailwind CSS company website for E-Pharma Services Rwanda and the FARUMASI digital health platform.
+Investor and company website for **E-Pharma Services Rwanda** and the live **FARUMASI** digital health platform ([www.farumasi.com](https://www.farumasi.com)).
+
+Live preview: [eps-blue.vercel.app](https://eps-blue.vercel.app)
 
 ---
 
 ## Project Structure
 
 ```
-epharma/
+eps-website/
 ├── public/
 │   ├── favicon.svg
-│   ├── farumasi-demo.mp4          ← Place your video here
-│   ├── farumasi-demo-poster.jpg   ← Place your video poster here
-│   ├── pharmacy-team.jpg          ← Place your pharmacy team photo here
-│   └── digital-health-platform.jpg← Place your platform screenshot here
+│   ├── Team.jpeg              ← About section team photo
+│   ├── profile.jpeg           ← Founder photo
+│   ├── web loyout.png         ← FARUMASI desktop screenshot
+│   ├── app loyout.jpeg        ← FARUMASI mobile screenshot
+│   └── _redirects             ← Netlify SPA fallback
 │
 ├── src/
+│   ├── site.js                ← Shared URLs, emails, WhatsApp
 │   ├── components/
 │   │   ├── Navbar.jsx
 │   │   ├── Hero.jsx
@@ -26,6 +30,7 @@ epharma/
 │   │   ├── Farumasi.jsx
 │   │   ├── PlatformFeatures.jsx
 │   │   ├── Traction.jsx
+│   │   ├── Investors.jsx
 │   │   ├── WhyRwanda.jsx
 │   │   ├── Impact.jsx
 │   │   ├── Founder.jsx
@@ -36,36 +41,31 @@ epharma/
 │   └── index.css
 │
 ├── index.html
-├── package.json
-├── vite.config.js
-├── tailwind.config.js
-└── postcss.config.js
+├── vercel.json
+├── .env.example
+└── package.json
 ```
 
 ---
 
-## Media Assets — Where to Place Them
+## Media Assets
 
-All media files go inside the `/public/` folder:
+| File | Used in |
+|------|---------|
+| `Team.jpeg` | About section |
+| `profile.jpeg` | Founder section |
+| `web loyout.png` | FARUMASI desktop mockup |
+| `app loyout.jpeg` | FARUMASI mobile mockup |
 
-| File | Purpose | Where to Place |
-|------|---------|----------------|
-| `farumasi-demo.mp4` | Hero section background video | `/public/farumasi-demo.mp4` |
-| `farumasi-demo-poster.jpg` | Fallback poster for video | `/public/farumasi-demo-poster.jpg` |
-| `pharmacy-team.jpg` | About section image | `/public/pharmacy-team.jpg` |
-| `digital-health-platform.jpg` | FARUMASI platform image | `/public/digital-health-platform.jpg` |
+Hero uses a YouTube embed of the FARUMASI platform overview (no local video required).
 
-### Recommended image dimensions:
-- `pharmacy-team.jpg` → 1200×800px, high quality, JPG
-- `digital-health-platform.jpg` → 1600×900px, landscape, JPG or PNG
-- `farumasi-demo-poster.jpg` → 1920×1080px, full HD, JPG
-- `farumasi-demo.mp4` → 1080p, under 10MB for fast loading, 10–15s loop
+---
 
-### Tips for placeholder images (if you don't have real ones yet):
-- Use Unsplash for free high-quality healthcare photos:
-  - Pharmacy team: https://unsplash.com/s/photos/pharmacy-team
-  - Digital health: https://unsplash.com/s/photos/digital-health
-- For the video, you can use a screen recording of your FARUMASI prototype.
+## Contact form
+
+Copy `.env.example` to `.env` and set `VITE_FORMSPREE_ID` for Formspree. Without it, the form opens a `mailto:` to the founder email.
+
+Support: **support@farumasi.com** · WhatsApp: **+250780946600**
 
 ---
 

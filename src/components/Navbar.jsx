@@ -1,11 +1,14 @@
 import React, { useState, useEffect } from 'react'
 import { Menu, X, ChevronRight } from 'lucide-react'
 
+import { SITE } from '../site'
+
 const navLinks = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
   { label: 'Market Entry', href: '#market-entry' },
   { label: 'FARUMASI', href: '#farumasi' },
+  { label: 'Investors', href: '#investors' },
   { label: 'Contact', href: '#contact' },
 ]
 

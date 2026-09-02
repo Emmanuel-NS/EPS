@@ -35,7 +35,7 @@ export default function Founder() {
             </h2>
             <div className="w-12 h-px bg-gray-900 mb-8"></div>
             <p className="text-gray-600 leading-relaxed max-w-xl mb-12 text-lg font-normal">
-              E-Pharma Services Rwanda was founded by a software engineer with a strong conviction that health systems in Africa deserve the same quality of digital infrastructure available elsewhere â€” built locally, for local needs.
+              E-Pharma Services Rwanda was founded by a software engineer with a strong conviction that health systems in Africa deserve the same quality of digital infrastructure available elsewhere — built locally, for local needs.
             </p>
 
             <div className="space-y-6 mb-12 border-l border-gray-200 pl-6">
