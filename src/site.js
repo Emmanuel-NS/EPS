@@ -10,6 +10,8 @@ export const SITE = {
     contact: 'info@farumasi.com',
   },
 
+  siteUrl: 'https://eps-rwanda.vercel.app',
+
   api: {
     base: import.meta.env.VITE_API_BASE_URL?.trim() || 'https://api.farumasi.com/api/v1',
   },

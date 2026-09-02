@@ -2,7 +2,7 @@
 
 Corporate website for **E-Pharma Services Rwanda** and the **FARUMASI** digital health platform.
 
-Live preview: [eps-blue.vercel.app](https://eps-blue.vercel.app)
+Live site: [eps-rwanda.vercel.app](https://eps-rwanda.vercel.app) · Custom domain: [eps.farumasi.com](https://eps.farumasi.com) (when configured)
 
 ---
 

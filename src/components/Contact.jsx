@@ -41,10 +41,11 @@ export default function Contact() {
       }
       setSubmitted(true)
     } catch (err) {
+      const msg = err instanceof Error ? err.message : ''
       setError(
-        err instanceof Error && err.message
-          ? err.message
-          : `Could not send your message. Please email us at ${SITE.emails.contact}.`,
+        msg === 'Failed to fetch'
+          ? `Could not reach our server. Please email us directly at ${SITE.emails.contact} or call ${SITE.phones.display}.`
+          : msg || `Could not send your message. Please email us at ${SITE.emails.contact}.`,
       )
     } finally {
       setLoading(false)
