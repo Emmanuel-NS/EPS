@@ -1,5 +1,5 @@
 import React from 'react'
-import { Mail, MapPin, ArrowRight } from 'lucide-react'
+import { Mail, MapPin, Phone, ArrowRight } from 'lucide-react'
 import { SITE } from '../site'
 
 const navLinks = [
@@ -54,6 +54,10 @@ export default function Footer() {
               <a href={`mailto:${SITE.emails.contact}`} className="flex items-center gap-2 text-gray-400 hover:text-white text-xs transition-colors">
                 <Mail size={14} />
                 {SITE.emails.contact}
+              </a>
+              <a href={SITE.phones.tel} className="flex items-center gap-2 text-gray-400 hover:text-white text-xs transition-colors">
+                <Phone size={14} />
+                {SITE.phones.display}
               </a>
               <div className="flex items-center gap-2 text-gray-400 text-xs">
                 <MapPin size={14} />

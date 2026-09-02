@@ -26,7 +26,7 @@ export default function Leadership() {
       <div className="container-xl">
         <div className="max-w-3xl mx-auto text-center mb-16">
           <div className="inline-flex items-center text-gray-500 font-bold text-[10px] tracking-[0.2em] uppercase mb-6">
-            Leadership &amp; Values
+            Leadership & Values
           </div>
           <h2 className="font-display text-4xl lg:text-5xl font-bold text-gray-900 leading-[1.1] tracking-tight mb-8">
             Committed to better healthcare access.

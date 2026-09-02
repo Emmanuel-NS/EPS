@@ -1,36 +1,25 @@
 /** Shared URLs and contact details for EPS / FARUMASI. */
-
 export const SITE = {
-
   company: 'E-Pharma Services Rwanda',
-
   product: 'FARUMASI',
-
   tagline: 'Healthcare consultation and digital health infrastructure across Rwanda and East Africa.',
-
   location: 'Kigali, Rwanda',
-
   focus: 'Rwanda & Sub-Saharan Africa',
 
-
-
   emails: {
-
-    contact: 'support@farumasi.com',
-
+    contact: 'info@farumasi.com',
   },
 
-
+  phones: {
+    display: '+250790160172',
+    tel: 'tel:+250790160172',
+    whatsappHref: 'https://wa.me/250790160172',
+  },
 
   farumasi: {
-
     home: 'https://www.farumasi.com',
-
+    pharmacy: 'https://pharmacy.farumasi.com',
     privacy: 'https://www.farumasi.com/legal/privacy',
-
     terms: 'https://www.farumasi.com/legal/terms',
-
   },
-
 }
-

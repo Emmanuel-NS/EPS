@@ -63,7 +63,7 @@ Hero uses a YouTube embed of the FARUMASI platform overview (no local video requ
 
 Copy `.env.example` to `.env` and set `VITE_FORMSPREE_ID` for Formspree. Without it, the form opens a `mailto:` to the general contact email.
 
-Contact: **support@farumasi.com**
+Contact: **info@farumasi.com** · **+250790160172**
 
 ---
 

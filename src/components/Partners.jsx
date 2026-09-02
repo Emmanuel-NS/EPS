@@ -32,7 +32,7 @@ export default function Partners() {
         <div className="grid lg:grid-cols-2 gap-16 lg:gap-24 items-start">
           <div>
             <div className="inline-flex items-center text-green-400 font-bold text-[10px] tracking-[0.2em] uppercase mb-6">
-              Partners &amp; Stakeholders
+              Partners & Stakeholders
             </div>
             <h2 className="font-display text-4xl md:text-5xl font-bold leading-[1.1] tracking-tight mb-8">
               Working together to expand access.

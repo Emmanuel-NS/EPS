@@ -89,7 +89,7 @@ export default function WhyRwanda() {
                 "Built in Rwanda. Designed for Africa."
               </div>
               <p className="text-gray-400 text-sm leading-relaxed">
-                FARUMASI&apos;s architecture and E-Pharma&apos;s consultation services are built for regional scalability — starting strong in Rwanda, with a clear vision for Sub-Saharan Africa expansion.
+                FARUMASI's architecture and E-Pharma's consultation services are built for regional scalability — starting strong in Rwanda, with a clear vision for Sub-Saharan Africa expansion.
               </p>
             </div>
           </div>

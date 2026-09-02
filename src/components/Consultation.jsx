@@ -53,7 +53,7 @@ export default function Consultation() {
               Consultation Services
             </div>
             <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-[1.1] tracking-tight">
-              Expert guidance for<br />Rwanda&apos;s healthcare market.
+              Expert guidance for<br />Rwanda's healthcare market.
             </h2>
           </div>
           <div>
@@ -63,7 +63,7 @@ export default function Consultation() {
             </p>
             <div className="bg-white border-l-4 border-gray-900 p-6 shadow-sm">
               <p className="text-gray-900 text-sm leading-relaxed font-semibold">
-                &ldquo;Our role is advisory. We bring local insight, preparation, and operational coordination so your organisation can engage the Rwandan market responsibly and with confidence.&rdquo;
+                "Our role is advisory. We bring local insight, preparation, and operational coordination so your organisation can engage the Rwandan market responsibly and with confidence."
               </p>
             </div>
           </div>

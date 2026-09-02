@@ -31,7 +31,7 @@ export default function About() {
             </div>
 
             <h2 className="font-display text-4xl lg:text-5xl font-bold text-gray-900 leading-[1.1] tracking-tight mb-8">
-              Bridging Global Health Innovation &amp; Local Access.
+              Bridging Global Health Innovation & Local Access.
             </h2>
 
             <div className="bg-gray-50 border-l-4 border-gray-900 p-6 md:p-8 mb-10">

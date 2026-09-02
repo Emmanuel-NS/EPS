@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { Mail, Send, CheckCircle2, MapPin, Globe } from 'lucide-react'
+import { Mail, Phone, Send, CheckCircle2, MapPin, Globe } from 'lucide-react'
 import { SITE } from '../site'
 
 const FORMSPREE_ID = import.meta.env.VITE_FORMSPREE_ID?.trim()
@@ -28,12 +28,13 @@ export default function Contact() {
             company: form.company,
             message: form.message,
             _subject: `[EPS Website] ${form.company || form.name}`,
+            _replyto: form.email,
           }),
         })
         if (!res.ok) throw new Error('Could not send message')
         setSubmitted(true)
       } catch {
-        setError('Could not send your message. Please email us directly.')
+        setError(`Could not send your message. Please email us at ${SITE.emails.contact}.`)
       } finally {
         setLoading(false)
       }
@@ -57,11 +58,11 @@ export default function Contact() {
             Contact
           </div>
           <h2 className="font-display text-4xl lg:text-5xl font-bold text-white leading-[1.1] tracking-tight mb-8">
-            Let&apos;s start a conversation.
+            Let's start a conversation.
           </h2>
           <div className="w-12 h-px bg-white/20 mx-auto mb-8" />
           <p className="text-gray-400 text-lg leading-relaxed font-normal">
-            Whether you represent a healthcare company, pharmacy network, or institutional partner — we&apos;d welcome hearing from you.
+            Whether you represent a healthcare company, pharmacy network, or institutional partner — we'd welcome hearing from you.
           </p>
         </div>
 
@@ -70,15 +71,26 @@ export default function Contact() {
             <div className="space-y-12">
               <div>
                 <div className="text-gray-900 font-bold text-xs uppercase tracking-[0.2em] mb-6">Get in touch</div>
-                <a href={`mailto:${SITE.emails.contact}`} className="flex items-start gap-4 group">
-                  <div className="w-10 h-10 bg-white border border-gray-200 flex items-center justify-center text-gray-900 shrink-0 group-hover:bg-gray-900 group-hover:text-white transition-colors duration-300">
-                    <Mail size={16} />
-                  </div>
-                  <div>
-                    <div className="text-[10px] uppercase font-bold tracking-widest text-gray-500 mb-1">General inquiries</div>
-                    <div className="text-gray-900 text-sm font-semibold group-hover:text-green-600 transition-colors break-all">{SITE.emails.contact}</div>
-                  </div>
-                </a>
+                <div className="space-y-6">
+                  <a href={`mailto:${SITE.emails.contact}`} className="flex items-start gap-4 group">
+                    <div className="w-10 h-10 bg-white border border-gray-200 flex items-center justify-center text-gray-900 shrink-0 group-hover:bg-gray-900 group-hover:text-white transition-colors duration-300">
+                      <Mail size={16} />
+                    </div>
+                    <div>
+                      <div className="text-[10px] uppercase font-bold tracking-widest text-gray-500 mb-1">Email</div>
+                      <div className="text-gray-900 text-sm font-semibold group-hover:text-green-600 transition-colors break-all">{SITE.emails.contact}</div>
+                    </div>
+                  </a>
+                  <a href={SITE.phones.tel} className="flex items-start gap-4 group">
+                    <div className="w-10 h-10 bg-white border border-gray-200 flex items-center justify-center text-gray-900 shrink-0 group-hover:bg-gray-900 group-hover:text-white transition-colors duration-300">
+                      <Phone size={16} />
+                    </div>
+                    <div>
+                      <div className="text-[10px] uppercase font-bold tracking-widest text-gray-500 mb-1">Phone</div>
+                      <div className="text-gray-900 text-sm font-semibold group-hover:text-green-600 transition-colors">{SITE.phones.display}</div>
+                    </div>
+                  </a>
+                </div>
               </div>
 
               <div>
@@ -200,7 +212,7 @@ export default function Contact() {
                   )}
                 </button>
                 <p className="text-gray-400 text-[10px] uppercase tracking-wider text-center mt-6">
-                  Your information is handled in accordance with our privacy policy.
+                  Messages are sent to {SITE.emails.contact}. Your information is handled in accordance with our privacy policy.
                 </p>
               </form>
             )}
